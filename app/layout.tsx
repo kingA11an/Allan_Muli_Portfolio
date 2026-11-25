@@ -29,6 +29,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${clashDisplay.variable} ${spaceGrotesk.variable}`}
     >
       <body className="bg-background font-body text-foreground antialiased">

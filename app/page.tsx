@@ -1,10 +1,12 @@
 import Hero from "@/components/Hero";
+import Navbar from "@/components/Navbar"
 
 export default function Home() {
   return (
     <main>
+      <Navbar />
       <Hero
-        name="Allan Ndulu"
+        name="Allan Muli"
         role="Aspiring Software Engineer"
         tagline="I build clean, fast things for the web, and I'm learning something new every day."
       />
