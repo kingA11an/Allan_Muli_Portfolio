@@ -12,7 +12,10 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 export default function Hero({ name, role, tagline }: HeroProps) {
   return (
-    <section className="relative flex min-h-screen flex-col items-center justify-center gap-4 overflow-hidden px-6 text-center">
+    <section
+      id="about"
+      className="relative flex min-h-screen scroll-mt-24 flex-col items-center justify-center gap-4 overflow-hidden px-6 text-center"
+    >
       {/* soft glow behind the text */}
       <div
         aria-hidden

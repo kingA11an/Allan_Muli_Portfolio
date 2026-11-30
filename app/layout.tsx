@@ -17,8 +17,8 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Allan Ndulu | Developer Portfolio",
-  description: "Portfolio of Allan Ndulu, aspiring software engineer.",
+  title: "Allan Muli | Developer Portfolio",
+  description: "Portfolio of Allan Muli, aspiring software engineer.",
 };
 
 export default function RootLayout({
