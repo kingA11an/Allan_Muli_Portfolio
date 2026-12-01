@@ -187,7 +187,7 @@ export default function Contact() {
       <footer className="border-t border-foreground/10 px-6 py-8">
               <div className="mx-auto flex max-w-6xl flex-col items-center      justify-between gap-2 text-sm text-foreground/50 sm:flex-row">
               <p>© 2026 Allan Muli. All rights reserved.</p>
-              </div>
+               </div>
       </footer>
     </>
   );

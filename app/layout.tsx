@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import MotionProvider from "@/components/MotionProvider";
 
 const clashDisplay = localFont({
   src: "./fonts/ClashDisplay-Variable.woff2",
@@ -31,10 +32,10 @@ export default function RootLayout({
       lang="en"
       suppressHydrationWarning
       data-scroll-behavior="smooth"
-      className={`${clashDisplay.variable} ${spaceGrotesk.variable}`}
+      className={`motion-safe:scroll-smooth ${clashDisplay.variable} ${spaceGrotesk.variable}`}
     >
       <body className="bg-background font-body text-foreground antialiased">
-        {children}
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   );
