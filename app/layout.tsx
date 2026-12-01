@@ -17,7 +17,7 @@ const spaceGrotesk = Space_Grotesk({
   display: "swap",
 });
 
-const siteUrl = "https://vercel.com/allan-muli/allan-muli-portfolio/DhkiLxxZkH5qyYD77QCcGmDrg5mX";
+const siteUrl = "https://allan-muli-portfolio.vercel.app/";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
