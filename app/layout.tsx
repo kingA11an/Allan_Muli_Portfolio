@@ -17,9 +17,25 @@ const spaceGrotesk = Space_Grotesk({
   display: "swap",
 });
 
+const siteUrl = "https://allan-muli.vercel.app"; // swap afterwards
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Allan Muli | Developer Portfolio",
-  description: "Portfolio of Allan Muli, aspiring software engineer.",
+  description: "Portfolio of Allan Muli, aspiring software engineer and web developer.",
+  openGraph: {
+    title: "Allan Muli | Developer Portfolio",
+    description: "Portfolio of Allan Muli, aspiring software engineer and web developer.",
+    url: "/",
+    siteName: "Allan Muli",
+    type: "website",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Allan Muli | Developer Portfolio",
+    description: "Portfolio of Allan Muli, aspiring software engineer and web developer.",
+  },
 };
 
 export default function RootLayout({
